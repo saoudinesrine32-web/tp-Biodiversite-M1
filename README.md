@@ -20,3 +20,6 @@ Group:1
 ## Note
 The data are fictional and intended
 for teaching purposes only
+## Project Status
+The data and report have been checked individually.
+
